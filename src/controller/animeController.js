@@ -598,7 +598,7 @@ module.exports = {
   ),
   getLatest: handlePaginatedEndpoint(
     "getLatest",
-    (req) => scrapeLatest(req.query.page, { forceRefresh: isRefreshRequested(req) }),
+    (req) => scrapeLatest(req.query.page, { forceRefresh: isRefreshRequested(req), pages: req.query.pages }),
     "Failed to fetch latest anime"
   ),
   getPopular: handleEndpoint(

@@ -5,10 +5,12 @@ const route = require("./src/router/route");
 const { createRateLimiter } = require("./src/helper/rateLimiter");
 
 const app = express();
+const path = require("path");
 
 app.set("trust proxy", 1);
 app.set("query parser", "simple");
 app.disable("x-powered-by");
+app.use(express.static(path.join(__dirname, "public"), { index: "index.html" }));
 
 const allowedOrigins = (process.env.CORS_ORIGINS || "")
   .split(",")
