@@ -8,3 +8,5 @@ serviceAccountKey.json
 
 .vercel
 .env*
+AGENTS.md
+PRD.md
