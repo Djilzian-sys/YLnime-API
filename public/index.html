@@ -1,7 +1,65 @@
-﻿<!doctype html>
-<html lang="id"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#090b12"><title>Kuro â€” Anime, on your terms</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="/style.css"></head>
-<body><div class="shell"><aside class="sidebar"><a class="brand" href="#"><span class="brand-icon">K</span><span>kuro<span class="dot">.</span></span></a><div class="side-label">MENU</div><nav><a class="nav active" href="#home">Discover</a><a class="nav" href="#ongoing">Ongoing</a><a class="nav" href="#completed">Completed</a><a class="nav" href="#movie">Movies</a></nav><div class="side-label collection">YOUR SPACE</div><a class="nav" href="#saved">My watchlist</a><div class="side-note"><div class="note-orb">*</div><strong>Your next obsession<br>is one click away.</strong><small>Find something worth staying up for.</small><a href="#latest">Explore anime &rarr;</a></div><div class="profile"><div class="avatar">K</div><span><b>Guest viewer</b><small>Welcome to Kuro</small></span><span class="more">...</span></div></aside>
-<main><header class="topbar"><div class="crumb">Browse <span>/</span> <b>Discover</b></div><div class="top-actions"><label class="search"><span class="search-icon"></span><input id="search" placeholder="Search anime..." autocomplete="off"><kbd>CTRL K</kbd></label><button class="icon-btn" aria-label="Notifications">&#8226;<i></i></button><button class="header-avatar">K</button></div></header><div class="content"><section class="hero" id="home"><div class="hero-bg"></div><div class="hero-copy"><div class="eyebrow"><i></i> YOUR ANIME DESTINATION</div><h1>Stories worth<br>staying up for<span>.</span></h1><p>Find your next favorite. Follow every episode.<br>Your anime journey starts here.</p><a class="hero-cta" href="#ongoing">Explore anime <span aria-hidden="true">&#8599;</span></a></div><div class="hero-stamp"><span>ANIME</span><small>CURATED FOR YOU</small></div><div class="hero-pagination"><b></b><i></i><i></i><small>01 <span>/ 03</span></small></div></section><section class="section" id="ongoing"><div class="section-head"><div><div class="eyebrow muted">FRESH FROM JAPAN</div><h2>Currently airing <span aria-hidden="true">&#8599;</span></h2><p>New episodes, right on schedule.</p></div><a class="view-all" href="#ongoing">View all <b>â†’</b></a></div><div class="cards" id="ongoing-cards"><div class="loading">Finding your next favoriteâ€¦</div></div></section><section class="section" id="latest"><div class="section-head"><div><div class="eyebrow muted">JUST DROPPED</div><h2>Latest episodes <span aria-hidden="true">&#8599;</span></h2><p>The newest additions to your watchlist.</p></div><a class="view-all" href="#latest">View all <b>â†’</b></a></div><div class="cards compact" id="latest-cards"><div class="loading">Loading latest episodesâ€¦</div></div></section><section class="section" id="movie"><div class="section-head"><div><div class="eyebrow muted">FEATURED FILMS</div><h2>Anime movies <span>↗</span></h2><p>Stories made for the big screen.</p></div><a class="view-all" href="#movie">View all <b>→</b></a></div><div class="cards" id="movie-cards"><div class="loading">Loading movies…</div></div></section><footer>Made for the love of anime <span>*</span><small>Data provided by YLnime</small></footer></div></main></div><div class="toast" id="toast"></div><script src="/app.js"></script></body></html>
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#0b0b10">
+    <meta name="description" content="ZENKAINIME — temukan anime ongoing, episode terbaru, dan film pilihan.">
+    <title>ZENKAINIME — Temukan cerita anime berikutnya</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/style.css">
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Navigasi utama">
+        <a class="brand" href="#home" aria-label="ZENKAINIME beranda"><span class="brand-mark">Z</span><span>ZENKAINIME</span></a>
+        <p class="nav-label">JELAJAHI</p>
+        <nav class="main-nav">
+          <a class="nav-link active" href="#home"><span class="nav-icon">⌂</span>Discover</a>
+          <a class="nav-link" href="#ongoing"><span class="nav-icon">◷</span>Ongoing</a>
+          <a class="nav-link" href="#latest"><span class="nav-icon">✦</span>Episode terbaru</a>
+          <a class="nav-link" href="#movies"><span class="nav-icon">▷</span>Movies</a>
+          <a class="nav-link" href="#comics"><span class="nav-icon">▤</span>Komik</a>
+          <a class="nav-link" href="#library"><span class="nav-icon">♡</span>Favorit & progres</a>
+        </nav>
+        <div class="sidebar-card"><span class="sidebar-spark">✳</span><strong>Cerita baru<br>menunggumu.</strong><p>Jelajahi anime dan temukan favorit berikutnya.</p><a href="#ongoing">Mulai jelajah <span>↗</span></a></div>
+        <div class="sidebar-foot"><span class="status-dot"></span><span>Data diperbarui dari YLnime</span></div>
+      </aside>
 
+      <main id="home">
+        <header class="topbar">
+          <div class="breadcrumb">ZENKAINIME <span>/</span> <strong>Discover</strong></div>
+          <div class="top-actions">
+            <label class="search-box"><span class="search-icon" aria-hidden="true"></span><input id="search" type="search" placeholder="Cari judul anime..." autocomplete="off" aria-label="Cari anime"><kbd>Ctrl K</kbd></label>
+            <div class="account-actions"><button class="auth-button" id="auth-button" type="button">Masuk</button></div>
+          </div>
+        </header>
 
+        <div class="page-content">
+          <section class="hero" aria-labelledby="hero-title">
+            <div class="hero-art" aria-hidden="true"></div><div class="hero-shade" aria-hidden="true"></div>
+            <div class="hero-content"><span class="eyebrow"><i></i> TEMPAT CERITA DIMULAI</span><h1 id="hero-title">Ada dunia lain<br>yang menunggumu<span>.</span></h1><p>Temukan anime favorit berikutnya, dari episode terbaru<br class="desktop-break"> hingga kisah yang selalu ingin kamu ulang.</p><a class="primary-button" href="#ongoing">Jelajahi anime <span>↗</span></a></div>
+            <div class="hero-caption"><span class="caption-line"></span><span>YOUR NEXT STORY STARTS HERE</span></div>
+            <span class="hero-index">01 <i>/ 01</i></span>
+          </section>
 
+          <section class="section" id="ongoing" aria-labelledby="ongoing-title"><div class="section-heading"><div><span class="section-kicker">SEDANG TAYANG</span><h2 id="ongoing-title">Lanjutkan rasa penasaran <span>↗</span></h2><p>Episode baru dari anime yang sedang berjalan.</p></div><button class="text-link" type="button" data-list-view="ongoing">Lihat semua <span>→</span></button></div><div class="anime-grid" id="ongoing-cards" aria-live="polite"><div class="loading-state">Menyiapkan pilihan anime<span class="loading-dots">...</span></div></div></section>
+
+          <section class="section" id="latest" aria-labelledby="latest-title"><div class="section-heading"><div><span class="section-kicker">BARU DITAMBAHKAN</span><h2 id="latest-title">Episode terbaru <span>↗</span></h2><p>Update terkini untuk masuk ke daftar tontonanmu.</p></div><button class="text-link" type="button" data-list-view="latest">Lihat semua <span>→</span></button></div><div class="anime-grid compact-grid" id="latest-cards" aria-live="polite"><div class="loading-state">Memuat episode terbaru<span class="loading-dots">...</span></div></div><button class="load-more" id="latest-more" type="button" hidden>Muat episode lainnya</button></section>
+
+          <section class="section" id="movies" aria-labelledby="movies-title"><div class="section-heading"><div><span class="section-kicker">PILIHAN LAYAR LEBAR</span><h2 id="movies-title">Film anime <span>↗</span></h2><p>Satu cerita utuh, untuk malam yang istimewa.</p></div><button class="text-link" type="button" data-list-view="movie">Lihat semua <span>→</span></button></div><div class="anime-grid" id="movie-cards" aria-live="polite"><div class="loading-state">Memuat film anime<span class="loading-dots">...</span></div></div></section>
+
+          <section class="section" id="comics" aria-labelledby="comics-title"><div class="section-heading comics-heading"><div><span class="section-kicker">MANGA, MANHWA & MANHUA</span><h2 id="comics-title">Baca komik favoritmu <span>↗</span></h2><p>Update chapter terbaru, langsung di ZENKAINIME.</p></div><label class="type-filter">Tipe<select id="manga-type" aria-label="Filter tipe komik"><option value="">Semua</option><option value="manga">Manga</option><option value="manhwa">Manhwa</option><option value="manhua">Manhua</option></select></label></div><div class="manga-grid" id="manga-cards" aria-live="polite"><div class="loading-state">Memuat komik terbaru<span class="loading-dots">...</span></div></div><button class="load-more" id="manga-more" type="button" hidden>Muat komik lainnya</button></section>
+
+          <section class="section" id="library" aria-labelledby="library-title"><div class="section-heading"><div><span class="section-kicker">TERSIMPAN DI AKUNMU</span><h2 id="library-title">Favorit & lanjutkan <span>↗</span></h2><p>Anime favorit, komik favorit, dan progres terakhir tersimpan di akun emailmu.</p></div></div><div class="library-columns"><div class="library-panel"><h3>Favorit</h3><div class="library-grid" id="favorite-list"><div class="empty-state">Masuk untuk menyimpan favoritmu.</div></div></div><div class="library-panel"><h3>Lanjutkan menonton & membaca</h3><div class="library-grid" id="activity-list"><div class="empty-state">Progres tontonan dan bacaanmu akan muncul di sini.</div></div></div></div></section>
+
+          <footer class="site-footer"><a class="footer-brand" href="#home">ZENKAINIME</a><p>Dibuat untuk mereka yang mencintai cerita anime.</p></footer>
+        </div>
+      </main>
+    </div>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="/app.js" defer></script>
+  </body>
+</html>

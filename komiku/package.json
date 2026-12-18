@@ -1,0 +1,18 @@
+{
+  "name": "manga-api",
+  "version": "1.0.0",
+  "private": true,
+  "description": "REST API manga Shinigami lewat pool proxy",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "engines": {
+    "node": ">=20.12"
+  },
+  "dependencies": {
+    "cheerio": "^1.2.0",
+    "express": "^5.3.0"
+  }
+}

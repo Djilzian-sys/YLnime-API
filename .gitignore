@@ -3,6 +3,8 @@ node_modules/
 .vercel/
 scratch/
 *.log
+*firebase-adminsdk*.json
+serviceAccountKey.json
 
 .vercel
 .env*
